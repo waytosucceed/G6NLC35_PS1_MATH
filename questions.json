@@ -1,0 +1,129 @@
+{
+  "heading": "Coordinate Planes to Show Real-Life Situations",
+  "topics": [
+    {
+      "heading": "Coordinate Planes to Show Real-Life Situations",
+      "questions": [
+       {
+          "questionNo": 1,
+          "question": "The figure below shows the relationship between the time spent running and the distance covered.<br>Write the missing values in the table.",
+          "displayType": "table",
+          "tableStructure": [
+            ["Time (minutes)", "2", "4", "6", "8","INPUT"],
+            ["Distance (km)", "4", "INPUT", "12", "16","20"]
+          ],
+          "input": ["", ""],
+          "answer": ["10", "8"],
+          "image":"./assests/images/question/1.png"
+        },
+        {
+          "questionNo": 2,
+          "question": "The coordinate plane below shows the relationship between the number of goats and the litres of milk collected from them.<BR>Fill in the missing values in the table using the coordinate plane.",
+          "displayType": "table",
+          "tableStructure": [
+            ["Goats", "2", "4", "6", "INPUT"],
+            ["Milk (Litres)", "INPUT", "10", "15", "20"]
+          ],
+          "input": ["", ""],
+          "answer": ["8", "5"],
+          "image":"./assests/images/question/2.png"
+        },
+        {
+          "questionNo": 3,
+          "question": "The coordinate plane represents the number of juice crates  delivered depending on the number of hours worked.<BR> Write the missing values in the table.",
+          "displayType": "table",
+          "tableStructure": [
+            ["Hours Worked", "1", "INPUT", "3"],
+            ["Juice Crates Delivered", "6", "12", "INPUT"]
+          ],
+          "input": ["", ""],
+          "answer": ["2", "18"],
+          "image":"./assests/images/question/3.png"
+        },
+        {
+          "questionNo": 4,
+          "question": "The coordinate plane below shows the relationship between the distance travelled and the fuel used.<br> Complete the table using the coordinate plane.",
+          "displayType": "table",
+          "tableStructure": [
+            ["Distance in km", "5", "10", "INPUT","20"],
+            ["Fuel used (Litre)", "2", "INPUT", "6", "8"]
+          ],
+          "input": ["", ""],
+          "answer": ["15", "4"],
+          "image":"./assests/images/question/4.png"
+        },
+        {
+          "questionNo": 5,
+          "question": "The coordinate plane given below represents the relationship between the number of laundry loads done and the amount of water used.<br> Write the missing values in the table using the coordinate plane.",
+          "displayType": "table",
+          "tableStructure": [
+            ["Laundry Loads Done", "2", "4", "6", "INPUT"],
+            ["Water Used", "4", "INPUT", "12", "16"]
+          ],
+          "input": ["", ""],
+          "answer": ["8", "8"],
+          "image":"./assests/images/question/5.png"
+        },{
+    "questionNo": 6,
+    "question": ["<div style='display:flex'><div style='width:60%'>The table shows how many Cold drinks are sold per hour.<br> Two students drew coordinate planes.<br>Who is correct?</div><div style='width:40%'><img width='65%' src='./assests/images/question/6.png'></div></div>"],
+    "options": [
+      { "text": "Only Student A is correct" },
+      { "text": "Only Student B is correct" },
+      { "text": "Neither is correct" },
+      { "text": "Both are correct" }
+    ],
+    "answer": 1,
+          "image":"./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["<div style='display:flex'><div style='width:60%'>This table shows how many gems a player collects at each level of a game.<br> Two students drew coordinate planes.<br>Whose coordinate plane is complete?</div><div style='width:40%'><img width='65%' src='./assests/images/question/8.png'></div></div>"],
+    "options": [
+      { "text": "Only Student A is correct" },
+      { "text": "Only Student B is correct" },
+      { "text": "Neither is correct" },
+      { "text": "Both are correct" }
+    ],
+    "answer": 3,
+          "image":"./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["<div style='display:flex'><div style='width:60%'>This table shows how many ice creams a shop sells per hour.<br> Two students drew coordinate planes.<br>Who drew the coordinate plane correctly?</div><div style='width:40%'><img width='65%' src='./assests/images/question/10.png'></div></div>"],
+    "options": [
+      { "text": "Only Student A is correct" },
+      { "text": "Only Student B is correct" },
+      { "text": "Neither is correct" },
+      { "text": "Both are correct" }
+    ],
+    "answer": 1,
+          "image":"./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["<div style='display:flex'><div style='width:60%'>This table shows oranges collected over days.<br> Two students drew coordinate planes.<br>Who drew the coordinate plane correctly?</div><div style='width:40%'><img width='65%' src='./assests/images/question/12.png'></div></div>"],
+    "options": [
+      { "text": "Only Student A is correct" },
+      { "text": "Only Student B is correct" },
+      { "text": "Neither is correct" },
+      { "text": "Both are correct" }
+    ],
+    "answer": 0,
+          "image":"./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["<div style='display:flex'><div style='width:60%'>The table shows how many steps  a child walks each second.<br> Two students drew coordinate planes.<br>Who is correct?</div><div style='width:40%'><img width='65%' src='./assests/images/question/14.png'></div></div>"],
+    "options": [
+      { "text": "Only Student A is correct" },
+      { "text": "Only Student B is correct" },
+      { "text": "Neither is correct" },
+      { "text": "Both are correct" }
+    ],
+    "answer": 1,
+          "image":"./assests/images/question/15.png"
+  }
+      ]
+    }
+  ]
+}
